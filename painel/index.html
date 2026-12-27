@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel de pedidos</title>
+<link rel="stylesheet" href="painel.css">
+</head>
+<body>
+<header>
+  <h1>Painel de pedidos</h1>
+  <p>Empresa de impressão 3D com dados fictícios. Situação em 27/12/2026.</p>
+</header>
+<main>
+  <form class="filtros" onsubmit="return false">
+    <label>Cliente <select id="cliente"><option value="">Todos</option></select></label>
+    <label>Status <select id="status"><option value="">Todos</option><option>Orçamento</option><option>Em produção</option><option>Pronto</option><option>Entregue</option></select></label>
+    <label class="caixa"><input type="checkbox" id="atrasados"> Somente atrasados</label>
+  </form>
+  <dl class="numeros" aria-live="polite">
+    <div><dt>Faturado</dt><dd id="faturado"></dd></div>
+    <div><dt>Em aberto</dt><dd id="aberto"></dd></div>
+    <div><dt>Pedidos em aberto</dt><dd id="qtd"></dd></div>
+    <div><dt>Atrasados</dt><dd id="atraso"></dd></div>
+  </dl>
+  <div class="graficos">
+    <section><h2>Faturamento por cliente (R$)</h2><div class="tela"><canvas id="g-cliente" role="img" aria-label="Barras com o faturamento de cada cliente"></canvas></div></section>
+    <section><h2>Faturamento por mês de entrega (R$)</h2><div class="tela"><canvas id="g-mes" role="img" aria-label="Colunas com o faturamento de cada mês"></canvas></div></section>
+  </div>
+  <section>
+    <h2>Pedidos</h2>
+    <div class="rolagem" tabindex="0" role="region" aria-label="Tabela de pedidos">
+      <table><thead><tr><th>Pedido</th><th>Cliente</th><th>Descrição</th><th>Status</th><th>Entrega</th><th class="num">Atraso</th><th class="num">Valor</th></tr></thead><tbody id="linhas"></tbody></table>
+    </div>
+    <p id="vazio" hidden>Nenhum pedido com esses filtros. Mude o cliente ou o status.</p>
+  </section>
+</main>
+<script src="chart.min.js"></script>
+<script src="dados.js"></script>
+<script src="painel.js"></script>
+</body>
+</html>
