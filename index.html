@@ -1,56 +1,95 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio</title>
-    <link rel="stylesheet" href="/estilos/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leonardo Fagundes | Gestão, dados e sistemas</title>
+<meta name="description" content="Portfólio de Leonardo Fagundes: sites, painéis e automação de processos. Estudante de Análise e Desenvolvimento de Sistemas em Votorantim, SP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header class="Cabeçalho">
-        <nav class="Cabecalho__menu">
-            <a class="cabecalho__menu__link"href="index.html">Home</a>
-            <a class="cabecalho__menu__link"href="SOBREMIM.html">Sobre mim </a>
-          
-        </nav>
-    </header>
-    <main class="apresentacao">
-        <section class="apresentacao__conteudo">
-            <h1 class="apresentacao__conteudo__titulo">Eleve seu negócio digital a outro nível <strong 
-            class="titulo-destaque">com um Front-end de qualidade!
-            </strong></h1>
-            <p class="apresentacao__conteudo__texto">Olá! Sou Joana Santos, desenvolvedora
-            Front-end com especialidade em React, HTML e
-            CSS. Ajudo pequenos negócios e designers a
-            colocarem em prática boas ideias. Vamos
-            conversar?</p>
-            <div class="apresentacao__links">
-                <h2 class="apresentacao_links_subtitulo">Acesse minhas redes sociais</h2>
-                <a class="apresentacao__links__navegacao
-                " href="https://github.com/rafaballerini">
-                    <img src="./assets/github.png"
-                >GitHub
-                </a>
-                  <a class="apresentacao__links__navegacao
-                  " href="https://linkedin.com/in/rafaellaballerini">
-                    <img src="./assets/linkedin.png"
-                >Linkedin
-                </a>
-                 <a class="apresentacao__links__navegacao
-                 " href="https://twitch.tv/guilimadev">
-                    <img src="./assets/twitch.png"
-                >Twitch
-                </a>
-            </div>
-        </section>
-        <img src="./assets/Imagem.png" alt="Foto da Joana Santos programando">
-    </main>
-    <footer class="rodape">
-        <p>Desenvolvido por LEONARDO FAGUNDES </p>
-    </footer>
-</body>
+<header class="topo">
+  <a class="nome" href="#inicio">Leonardo Fagundes</a>
+  <nav aria-label="Principal">
+    <a href="#projetos">Projetos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
 
+<main id="inicio">
+  <section class="abertura">
+    <h1>Já administrei negócios. Agora construo os sistemas que eles usam.</h1>
+    <p>Trabalho com Power BI, Power Apps e SharePoint na Toyota do Brasil e curso Análise e Desenvolvimento de Sistemas. Aqui estão os projetos que desenvolvo fora de lá.</p>
+    <p class="acoes">
+      <a class="botao" href="#projetos">Ver projetos</a>
+      <a href="https://github.com/LeoFagundes07">GitHub</a>
+      <a href="https://www.linkedin.com/in/leonardofagundesti/">LinkedIn</a>
+    </p>
+  </section>
+
+  <section id="projetos" class="projetos">
+    <h2>Projetos</h2>
+
+    <article class="projeto principal">
+      <div class="texto">
+        <p class="estado">No ar</p>
+        <h3>DUO Negócios Imobiliários</h3>
+        <p>Site para dois corretores de Sorocaba, com catálogo de imóveis e painel próprio. Eles cadastram imóveis e acompanham os interessados sem depender de programador.</p>
+        <ul>
+          <li>Busca por cidade, tipo e preço, favoritos e comparação</li>
+          <li>Simulador de financiamento nos sistemas PRICE e SAC</li>
+          <li>Painel com cadastro de imóveis, contatos, visitas e exportação</li>
+        </ul>
+        <p class="tecnico">React, TypeScript, FastAPI, MongoDB, Vercel e Render</p>
+        <p><a class="botao" href="https://duo-imobiliaria.vercel.app">Abrir o site</a></p>
+      </div>
+      <div class="telas">
+        <img src="img/duo-inicio.jpg" width="1200" height="751" alt="Página inicial do site DUO, com busca de imóveis por cidade, tipo e preço">
+        <img src="img/duo-simulador.jpg" width="1200" height="686" loading="lazy" alt="Simulador de financiamento do site DUO, com valor, entrada, prazo e parcela">
+      </div>
+    </article>
+
+    <div class="par">
+      <article class="projeto">
+        <p class="estado">Código aberto</p>
+        <h3>Site da corretora Anne Carvalho</h3>
+        <p>O projeto que deu origem ao da DUO: catálogo de imóveis, captação de contatos e painel administrativo para uma corretora autônoma.</p>
+        <p class="tecnico">React, TypeScript, FastAPI e MongoDB</p>
+        <p><a href="https://github.com/LeoFagundes07/Corretora">Ver o código</a></p>
+      </article>
+      <article class="projeto">
+        <p class="estado andamento">Em construção</p>
+        <h3>Painel de indicadores</h3>
+        <p>Painel web com dados fictícios para acompanhar solicitações: o que está aberto, o que parou e há quantos dias. Vai crescer em etapas, com cada uma registrada no GitHub.</p>
+        <p class="tecnico">HTML, CSS, JavaScript e Chart.js</p>
+        <p><a href="https://github.com/LeoFagundes07/dashboard-industrial-web">Acompanhar</a></p>
+      </article>
+    </div>
+    <p class="nota">Uso ferramentas de inteligência artificial no desenvolvimento destes projetos.</p>
+  </section>
+
+  <section id="sobre" class="sobre">
+    <h2>Sobre</h2>
+    <div>
+      <p>Tive uma empresa de chinelos para casamento, uma hamburgueria e hoje tenho uma empresa de impressão 3D. Cuidar de cliente, preço, pedido e caixa me ensinou a perguntar primeiro qual problema o sistema precisa resolver.</p>
+      <dl>
+        <dt>Dados e processos</dt><dd>Power BI, Excel, Power Apps, Power Automate, SharePoint</dd>
+        <dt>Web</dt><dd>HTML, CSS, JavaScript, noções de Python e SQL</dd>
+        <dt>Salesforce</dt><dd>Agentblazer Innovator 2025, superbadges Agentforce Service e Prompt Builder Templates</dd>
+        <dt>Formação</dt><dd>Análise e Desenvolvimento de Sistemas, Anhanguera. Conclusão prevista para 2027</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer id="contato">
+  <h2>Vamos conversar</h2>
+  <p><a href="mailto:leeofagundes07@gmail.com">leeofagundes07@gmail.com</a></p>
+  <p>Votorantim, SP. Disponível para trabalho remoto, híbrido ou presencial.</p>
+</footer>
+</body>
 </html>
